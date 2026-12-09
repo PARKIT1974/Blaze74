@@ -22,10 +22,8 @@
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
 https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
-#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (Indovision) (Work)
-http://103.165.207.108:8000/play/a00c/index.m3u8
-
 #EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (T3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 http://t365.in//0976265177/2034078588/1139211
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4gsIGa4.png" group-title="CHANNEL FAVORITE", RCTI HD (R+)
@@ -46,9 +44,6 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 https://vidsemar.pages.dev/terraluna3/204.mpd
-
-#EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_sctv_big1.png" group-title="CHANNEL FAVORITE", SCTV (Indovision) (Work)
-http://103.165.207.108:8000/play/a00b/index.m3u8
 
 ##EXTINF:-1 tvg-id="tvOne.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png", TV ONE (MAX) (Work)
 ##https://cdnbal1.indihometv.com/atm/DASH/tvone/tvone-avc1_2500000=7-3277707030000000.mpd
