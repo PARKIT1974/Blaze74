@@ -15,16 +15,19 @@
 ==============================================================================================================
 
 
-##EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (V+) (Work)
-##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-##EXTVLCOPT:http-referrer=https://www.visionplus.id/
-##KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-##KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
-##https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
+#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
+https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
-#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (T3)
+##EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (T3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-http://t365.in//0976265177/2034078588/1139211
+##http://t365.in//0976265177/2034078588/1139211
+
+##EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR_restream
+##http://31.43.191.125:8080/live/restream/restream/34327.ts
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4gsIGa4.png" group-title="CHANNEL FAVORITE", RCTI HD (R+)
 #EXTVLCOPT:http-user-agent=android-R+
@@ -184,15 +187,18 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h248/04.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_key=https://dusk.biz.id/rpl/drm.php?id=71
 #KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=71&type=drm&token=apistech
 #KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=71&type=drm&token=alf-store
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=71
-#https://d2gr3zenqo3tg4.cloudfront.net/out/v1/77d7eac1b90247ac9aa745bd2eb47fa8/index.mpd
-##EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=71&type=license
+https://d2gr3zenqo3tg4.cloudfront.net/out/v1/77d7eac1b90247ac9aa745bd2eb47fa8/index.mpd
 ##https://proxy-v.rctiplus.id/live/web/foodtravel/index.m3u8
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
+
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=119&type=license
 
 ##EXTINF:-1 tvg-id="Max.Eats.id" tvg-logo="https://i.imgur.com/e9uVSRe.png" group-title="CHANNEL FAVORITE", MAX EATS (INDI)
 ##EXTVLCOPT:http-referrer=https://maxstream.tv/
@@ -292,22 +298,25 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 ========================================= SPORTS =============================================
 =============================================================================================
 
-#EXTINF:-1 tvg-id="SPOTV.id" tvg-name="SPOTV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://images.indihometv.com/logo_spotv_big.png" group-title="SPORTS", SPOTV 1 (V+)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTINF:-1 tvg-id="119" tvg-logo="https://images.indihometv.com/logo_spotv_big.png" group-title="SPORTS", SPOTV 1 (V+KEY)
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-##KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 ##KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=119
-https://dsgtq5sngxkde.cloudfront.net/spotv/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/spotv/index.m3u8
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=119&type=license
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
 
-#EXTINF:-1 tvg-id="SPOTV.2.id" tvg-name="SPOTV2" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://images.indihometv.com/logo_spotv2_big.png" group-title="SPORTS", SPOTV 2 (V+)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTINF:-1 tvg-id="120" tvg-logo="https://images.indihometv.com/logo_spotv2_big.png" group-title="SPORTS", SPOTV 2 (V+KEY)
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-##KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 ##KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=120
-https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8
-
+##https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=120&type=license
+https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd
 
 #EXTINF:-1 tvg-id="Motorvision.de@SD" group-title="SPORTS" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg", Motorvision (DENS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -317,8 +326,8 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/9/90/CCTV-5%2B_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original", CCTV 5+
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 
-#EXTINF:-1 tvg-id="Sportstars.id" tvg-name="Sportstars 1" tvg-logo="https://i.imgur.com/EYNMoIL.jpeg" group-title="SPORTS", SPORTSTARSᴴᴰ
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+##EXTINF:-1 tvg-id="Sportstars.id" tvg-name="Sportstars 1" tvg-logo="https://i.imgur.com/EYNMoIL.jpeg" group-title="SPORTS", SPORTSTARSᴴᴰ
+##EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -328,12 +337,15 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=112&type=drm&token=alf-store
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=112
 ##https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
+
+#EXTINF:-1 xui-id="10940" tvg-id="" tvg-name="SportStars 1" tvg-logo="https://i.imgur.com/EYNMoIL.jpeg" group-title="SPORTS", SPORTSTARSᴴᴰ (XCPRO)
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnqqlQubbnL98KWUsrIYRwac
 
 
-#EXTINF:-1 tvg-id="Sportstars.2.id" tvg-name="Sportstars 2" tvg-logo="https://i.imgur.com/iWdqbpD.jpeg" group-title="SPORTS", SPORTSTARS 2ᴴᴰ
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+##EXTINF:-1 tvg-id="Sportstars.2.id" tvg-name="Sportstars 2" tvg-logo="https://i.imgur.com/iWdqbpD.jpeg" group-title="SPORTS", SPORTSTARS 2ᴴᴰ
+##EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -343,8 +355,12 @@ https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=113&type=drm&token=alf-store
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=113
 ##https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
+
+#EXTINF:-1 xui-id="10941" tvg-id="" tvg-name="SportStars 2" tvg-logo="https://i.imgur.com/iWdqbpD.jpeg" group-title="SPORTS", SPORTSTARS 2ᴴᴰ (XCPRO)
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcngBOQI3Ry8gXmnVvVTGkcAQ
+
 
 ##EXTINF:-1 tvg-id="FightSports" tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml" tvg-logo="https://images.indihometv.com/logo_fightsport_big.png?v=2.0.0.13" group-title="SPORTS",FIGHT SPORTS HD (V+)
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
