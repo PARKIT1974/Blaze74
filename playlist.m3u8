@@ -696,19 +696,19 @@ https://tglmp03.akamaized.net/out/v1/43856347987b4da3890360b0d18b5dc5/manifest.m
 https://c.mjh.nz/abc-news.m3u8
 
 #EXTINF:-1 group-title="BERITA PENGETAHUAN" tvg-logo="https://i.imgur.com/vSz2WEp.png",BBC WORLD NEWS (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e7c10b448444c53904de46d1a30f427:d638c2cb75ff93d38b5ec8b6f5098dea
-##https://d84q7nw4qf3j3.cloudfront.net/out/v1/7d38a4525dfa42b08a94c22c173061da/index.mpd
-https://proxy-v.rctiplus.id/live/web/bbcworld/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bbcworld/index.m3u8
+
+#EXTINF:-1 tvg-id="BloombergTV.us@Asia" group-title="BERITA PENGETAHUAN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Bloomberg_Markets_logo.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", BLOOMBERG (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/bloomberg/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxNewsChannel.us@SD" group-title="BERITA PENGETAHUAN" tvg-logo="https://storage.googleapis.com/broadcastdialogue.com/uploads/2023/05/Fox-News-Channel.jpg", FOX NEWS (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=02a01b19989c4f6699b83aead96fff14:89ac6f2178c855ce6bf9e9b7e45eecbb
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/444f3d7b909d470f9f5a55c781a79728/index.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/foxnews/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-logo="https://assets-eu-01.kc-usercontent.com/80e06f8f-fc39-0158-c90c-a3da02f900f2/e32c5aa1-4453-4321-9fee-c89020620eca/Earth%20-%20Tile.jpg" group-title="BERITA PENGETAHUAN", BBC Earth US (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
