@@ -34,7 +34,8 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/in
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 ##https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
-https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
+https://rplus.inisemar.my.id/rcti.m3u8
 
 ##EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_sctv_big1.png" group-title="CHANNEL FAVORITE", SCTV (VID)
 ##EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
@@ -182,6 +183,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h248/04.m3u8
 
 #EXTINF:-1 tvg-id="OKTV.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://i.imgur.com/yKw6vvt.png", FOOD TRAVEL (V+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-user-agent=android-R+
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -194,14 +196,8 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h248/04.m3u8
 ##https://d2gr3zenqo3tg4.cloudfront.net/out/v1/77d7eac1b90247ac9aa745bd2eb47fa8/index.mpd
 ##https://proxy-v.rctiplus.id/live/web/foodtravel/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
-
-#EXTINF:-1 tvg-id="OKTV.id@SD" group-title="Lifestyle" tvg-logo="https://www.visionplus.id/images/repository/534/172534-LOGO-m.png",Food Travel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
-
-#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=119&type=license
+##https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
+https://rplus.inisemar.my.id/foodtravel.m3u8
 
 ##EXTINF:-1 tvg-id="Max.Eats.id" tvg-logo="https://i.imgur.com/e9uVSRe.png" group-title="CHANNEL FAVORITE", MAX EATS (INDI)
 ##EXTVLCOPT:http-referrer=https://maxstream.tv/
