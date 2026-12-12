@@ -665,9 +665,14 @@ https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8
 =====================================================================================================
 
 
-#EXTINF:-1 tvg-id="BTV.id@SD" group-title="BERITA PENGETAHUAN" tvg-logo="https://images.indihometv.com/logo_beritasatu_ver1.png", BTV (DENS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://op-flashcon-digdayaxenkoda.dens.tv/e6550891-6bef-42e1-bab9-13bf4af739ce/stream.m3u8?app_type=web&userid=lite&chname=BTV
+##EXTINF:-1 tvg-id="BTV.id@SD" group-title="BERITA PENGETAHUAN" tvg-logo="https://images.indihometv.com/logo_beritasatu_ver1.png", BTV (DENS) (Work)
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+##https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8
+
+#EXTINF:-1 tvg-id="BTV.id@SD" group-title="BERITA PENGETAHUAN" tvg-logo="https://images.indihometv.com/logo_beritasatu_ver1.png", BTV (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/btv/index.m3u8
 
 #EXTINF:-1 tvg-id="CNBC Indonesia" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://images.indihometv.com/logo_cnbcindonesia_ver1.png" group-title="BERITA PENGETAHUAN", CNBC Indonesia (ChannelFeed)
 #KODIPROP:inputstream=inputstream.adaptive
