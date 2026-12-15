@@ -131,12 +131,6 @@ https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 ##KODIPROP:inputstream.adaptive.license_key=http://enak.maling.pl/license?ch=41vU31_yOBQO7T9R4Qdl_t5Ef-2toUdi00BkPFN6IApj948uZQOlKFKz7ruWiiu717MnPteqTNLPoj_GB0v4KzfYYZTLlEW6xnO-xpfdkjMgi8rajbSYxuxYpe-nhcIRosoiln_L2FE8VRvZIpBVxok-VxsFheIG6wepAei2-rA
 ##http://enak.maling.pl/play.mpd?ch=41vU31_yOBQO7T9R4Qdl_rJNQNtSEBjpvPLA72a43PUPw0CezEzwqfqaA0KVZMnqFDumA9NZWhE3s75Oh6325xlTAJY07ZvpKvip-_Qq4G41DEVFxW93SivADXS4jgQMJY-7oANMbnOmFtMkb4_wKT7Bmg3elDgzzCerq0Ve_Ik
 
-#EXTINF:-1 group-title="CHANNEL FAVORITE" tvg-id="" tvg-logo="https://i.imgur.com/MxouOUv.png", Travel & Taste TRAVEL & TASTE (MALAYSIA)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
-
 ##EXTINF:-1 tvg-id="bonappetit.us@SD" tvg-logo="https://i.imgur.com/STyhzle.png" group-title="CHANNEL FAVORITE", Bon Appétit HD (1080p) (Work Good Alt for AFN)
 ##https://bonappetit-samsung.amagi.tv/playlist.m3u8
 
@@ -162,10 +156,11 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 ##KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 ##KODIPROP:inputstream.adaptive.license_key=1619db30b9ed42019abb760a0a3b5e7f:5921e47fb290ae263291b851c0b4b6e4
 ##https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/asianfoodnetwork_sd/default/index.mpd
-https://freem3u.xyz/api/live/play.m3u8?vid=215
 
-##EXTINF:-1 tvg-id="afnhd" group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_afc_big.png", AFN HD (Vietnam)
+
+#EXTINF:-1 tvg-id="afnhd" group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_afc_big.png", AFN HD (Vietnam)
 ##https://liveh12.vtvprime.vn/hls/AFC/03.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=215
 
 ##EXTINF:0 tvg-logo="https://images.indihometv.com/logo_afc_big.png" group-title="CHANNEL FAVORITE", AFN HD (Thailand)
 ##KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -190,7 +185,13 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h248/04.m3u8
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 ##https://op-group1-swiftservehd-1.dens.tv/h/h221/01.m3u8
 
-#EXTINF:-1 tvg-id="OKTV.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://i.imgur.com/yKw6vvt.png", FOOD TRAVEL (V+)
+#EXTINF:-1 group-title="CHANNEL FAVORITE" tvg-id="" tvg-logo="https://i.imgur.com/MxouOUv.png", Travel & Taste TRAVEL & TASTE (MALAYSIA)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
+
+##EXTINF:-1 tvg-id="OKTV.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://i.imgur.com/yKw6vvt.png", FOOD TRAVEL (V+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #KODIPROP:inputstream=inputstream.adaptive
@@ -205,7 +206,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h248/04.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=71&type=license
 ##https://d2gr3zenqo3tg4.cloudfront.net/out/v1/77d7eac1b90247ac9aa745bd2eb47fa8/index.mpd
 ##https://proxy-v.rctiplus.id/live/web/foodtravel/index.m3u8
-https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
+##https://dsgtq5sngxkde.cloudfront.net/foodtravel/index.m3u8
 
 ##EXTINF:-1 tvg-id="Max.Eats.id" tvg-logo="https://i.imgur.com/e9uVSRe.png" group-title="CHANNEL FAVORITE", MAX EATS (INDI)
 ##EXTVLCOPT:http-referrer=https://maxstream.tv/
