@@ -133,8 +133,12 @@ https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 ##KODIPROP:inputstream.adaptive.license_key=http://enak.maling.pl/license?ch=41vU31_yOBQO7T9R4Qdl_t5Ef-2toUdi00BkPFN6IApj948uZQOlKFKz7ruWiiu717MnPteqTNLPoj_GB0v4KzfYYZTLlEW6xnO-xpfdkjMgi8rajbSYxuxYpe-nhcIRosoiln_L2FE8VRvZIpBVxok-VxsFheIG6wepAei2-rA
 ##http://enak.maling.pl/play.mpd?ch=41vU31_yOBQO7T9R4Qdl_rJNQNtSEBjpvPLA72a43PUPw0CezEzwqfqaA0KVZMnqFDumA9NZWhE3s75Oh6325xlTAJY07ZvpKvip-_Qq4G41DEVFxW93SivADXS4jgQMJY-7oANMbnOmFtMkb4_wKT7Bmg3elDgzzCerq0Ve_Ik
 
-#EXTINF:-1 tvg-id="bonappetit.us@SD" tvg-logo="https://i.imgur.com/STyhzle.png" group-title="CHANNEL FAVORITE", Bon Appétit HD (1080p)
-https://bonappetit-samsung.amagi.tv/playlist.m3u8
+##EXTINF:-1 tvg-id="bonappetit.us@SD" tvg-logo="https://i.imgur.com/STyhzle.png" group-title="CHANNEL FAVORITE", Bon Appétit HD (1080p) (Work)
+##https://bonappetit-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://images.indihometv.com/logo_afc_big.png" group-title="CHANNEL FAVORITE", ASIAN FOOD NETWORK
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://202.169.224.203:8800/udp/239.9.1.5:1234
 
 ##EXTINF:-1 tvg-id="Asian.Food.Network.id" tvg-name="Asian Food Network.id" tvg-logo="https://images.indihometv.com/logo_afc_big.png" group-title="CHANNEL FAVORITE", ASIAN FOOD NETWORK (TS) (Work Lag)
 ##EXTVLCOPT:http-referrer=https://www.indihometv.com/
@@ -1103,13 +1107,13 @@ https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8
 SPECIAL CHANNEL TRANSVISION (LEG PUTAR SUBUH ATAU TENGAH MALAM)
 ===============================================================
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" group-title="SPECIAL CHANNEL", AFN/Asian Food Network
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1 PotPlayerLib/1.7.23171 Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://013tv.com:8080/F33848/cbd9779b/298503
+##EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" group-title="SPECIAL CHANNEL", AFN/Asian Food Network (Work)
+##EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1 PotPlayerLib/1.7.23171 Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+##http://013tv.com:8080/F33848/cbd9779b/298503
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" group-title="SPECIAL CHANNEL", Asian Food Network (Test)
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-http://202.169.224.203:8800/udp/239.9.1.5:1234
+##EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" group-title="SPECIAL CHANNEL", Asian Food Network (Test)
+##EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+##http://202.169.224.203:8800/udp/239.9.1.5:1234
 
 ##EXTINF:-1 tvg-id="EatNGo.id@SD" group-title="SPECIAL CHANNEL" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2c888072-873a-4b67-b104-27f7ee5caa63.png", Eat N Go
 ##KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
