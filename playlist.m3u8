@@ -14,9 +14,13 @@
 ==========================================  CHANNEL FAVORITE  ================================================
 ==============================================================================================================
 
-#EXTINF:-1 tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR FHD (SPMID)
+#EXTINF:-1 tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR HD (DENS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
+
+##EXTINF:-1 tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR FHD (SPMID) (Work/leg/live sepak bola)
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+##http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw
 
 ##EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_indosiar_big1.png" group-title="CHANNEL FAVORITE", INDOSIAR (V+) (Work)
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -33,32 +37,27 @@ http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw
 ##https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
 https://rplus.inisemar.my.id/rcti.m3u8
 
-##EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://images.indihometv.com/logo_sctv_big1.png" group-title="CHANNEL FAVORITE", SCTV (VID)
-##EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-##EXTVLCOPT:http-referrer=http://www.vidio.com/
-##EXTVLCOPT:http-origin=http://www.vidio.com
-##KODIPROP:inputstreamaddon=inputstream.adaptive
-##KODIPROP:inputstream.adaptive.manifest_type=dash
-##KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-##https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
-
 #EXTINF:-1 tvg-id="SCTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://images.indihometv.com/logo_sctv_big1.png" group-title="CHANNEL FAVORITE", SCTV (VID)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 https://vidsemar.pages.dev/terraluna3/204.mpd
 
-##EXTINF:-1 tvg-id="tvOne.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png", TV ONE (MAX) (Work)
-##https://cdnbal1.indihometv.com/atm/DASH/tvone/tvone-avc1_2500000=7-3277707030000000.mpd
+##EXTINF:-1 tvg-logo="https://i.imgur.com/8g6gNYB.png" group-title="Nasional 🇮🇩", SCTV (DENS) (Work)
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+##https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
+
+#EXTINF:-1 tvg-id="tvOne.id@SD" group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png", TV ONE (MAX) (Work)
+https://cdnbal1.indihometv.com/atm/DASH/tvone/tvone-avc1_2500000=7-3277707030000000.mpd
 
 #EXTINF:-1 group-title="CHANNEL FAVORITE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png", TV ONE (DENS)
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 #EXTVLCOPT:http-referrer=https://delta.dens.tv/
 https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
 
-##EXTINF:-1 tvg-name="TV ONE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png" group-title="CHANNEL FAVORITE",TV ONE (DENS)
-##EXTVLCOPT:http-referrer=http://www.dens.tv/
-##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-##http://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=tvOne
+#EXTINF:-1 tvg-name="TV ONE" tvg-logo="https://images.indihometv.com/logo_tvone_big1.png" group-title="CHANNEL FAVORITE",TV ONE (DENS) (Work)
+#EXTVLCOPT:http-referrer=http://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+http://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=tvOne
 
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" group-title="CHANNEL FAVORITE" tvg-name="TV Nasional" tvg-country="ID" tvg-logo="https://images.indihometv.com/logo_metrotv_big1.png", METRO TV HD (DENS)
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
@@ -494,18 +493,22 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
 
-#EXTINF:-1 tvg-id="Entertainment.id@SD" group-title="HIBURAN" tvg-logo="https://i.imgur.com/hp7D9wT.png", ENTERTAINMENT (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://dusk.biz.id/rpl/drm.php?id=72
-#KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=72&type=drm&token=apistech
-#KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=72&type=drm&token=alf-store
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=72
+#EXTINF:-1 tvg-logo="https://images.indihometv.com/logo_trans7_big1.png" group-title="HIBURAN", TRANS 7 (GVIS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://gvisiontv2.channell.my.id/chxy/id/trans.php/.m3u8?ch=trans7
+
+##EXTINF:-1 tvg-id="Entertainment.id@SD" group-title="HIBURAN" tvg-logo="https://i.imgur.com/hp7D9wT.png", ENTERTAINMENT (V+) (Work/jadi ch Klasik)
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+##KODIPROP:inputstream=inputstream.adaptive
+##KODIPROP:inputstream.adaptive.manifest_type=mpd
+##KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+##KODIPROP:inputstream.adaptive.license_key=https://dusk.biz.id/rpl/drm.php?id=72
+##KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=72&type=drm&token=apistech
+##KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=72&type=drm&token=alf-store
+##KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=72
 ##https://d2xx73ro32cip.cloudfront.net/out/v1/a90cb773466446b08595007bab12b920/index.mpd
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/mncent/index.m3u8
+##EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/mncent/index.m3u8
 
 #EXTINF:-1 tvg-id="AllPlay.Ent.id" tvg-name="" tvg-logo="https://i.imgur.com/Pfo25Nv.png" group-title="HIBURAN", MAX REELS
 #EXTVLCOPT:http-referrer=https://www.indihometv.com/
